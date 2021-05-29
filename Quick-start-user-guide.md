@@ -3,7 +3,6 @@
 3. Start REAPER.
 4. Load helper/example scripts into REAPER (Actions > Show action list... > New action... > Load ReaScript... and select ReaBlink .lua files).
 5. Start ReaBlink Monitor from action list.
-6. Use ReaBlink scripts to control REAPER in sync with Link session.
-7. Optionally, use ToggleStartStopSync and TogglePuppet to enable continuous syncronization between REAPER and Link session. When using Master or Puppet mode, REAPER timeline can be divided into 'scene-like' sections by using Tempo/time signature markers.
+6. ReaBlink Monitor enables Blink (SetEnabled), SetSyncStartStop, SetCaptureTransportCommands and SetPuppet. REAPER should now be listening for transport and tempo changes in Link session, and broadcast local changes in transport state or tempo.
 
 ReaScript API documentation is provided (Help > ReaScript documentation > 'Blink_' prefixed entries).
