@@ -8,4 +8,3 @@ cd build
 cmake -G "Unix Makefiles" -DCMAKE_BUILD_TYPE="Release" ../
 make
 ```
-Newly built `reaper_reablink.so` file is placed in root directory of repository. Copy/move it into REAPER UserPlugins directory. If build type is `"Debug"`, it's placed directly in users REAPER UserPlugins directory. Unless you're developing source code and testing, you should do `"Release"` build. 
