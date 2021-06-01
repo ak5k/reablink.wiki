@@ -6,3 +6,4 @@ cd reablink
 cmake -B ./build/ -DCMAKE_BUILD_TYPE="Release"
 cmake --build ./build/ --config "Release"
 ```
+ReaBlink is built into `./build/source/reaper_reablink-{architecture}.so`.
