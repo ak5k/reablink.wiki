@@ -3,8 +3,6 @@ Make sure Linux distribution specific build-essential / 'Development Tools' pack
 cd [your working directory/repo collection/whatever]
 git clone https://github.com/ak5k/reablink
 cd reablink
-mkdir build
-cd build
-cmake -G "Unix Makefiles" -DCMAKE_BUILD_TYPE="Release" ../
-make
+cmake -B ./build/ -DCMAKE_BUILD_TYPE="RELEASE"
+cmake --build ./build/ --config "Release"
 ```
