@@ -1,4 +1,4 @@
-1. Download [ReaBlink](https://github.com/ak5k/reablink/releases/latest). REAPER 5.62 or later required. Pre-built Linux releases require a quite recent distro to run. For older Linux platforms, see [build from source on Linux](https://github.com/ak5k/reablink/wiki/Building-from-source-on-Linux).
+1. Download [ReaBlink](https://github.com/ak5k/reablink/releases/latest). REAPER 5.96 or later required. Pre-built Linux releases require a quite recent distro to run. For older Linux platforms, see [build from source on Linux](https://github.com/ak5k/reablink/wiki/Building-from-source-on-Linux).
 2. Place reaper_reablink...{dll,dylib,so} into REAPER UserPlugins directory.
 3. Start REAPER.
 4. Load helper/example scripts into REAPER (Actions > Show action list... > New action... > Load ReaScript... and select ReaBlink .lua files).
