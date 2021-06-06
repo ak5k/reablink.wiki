@@ -1,4 +1,4 @@
-1. Download [ReaBlink](https://github.com/ak5k/reablink/releases/latest). Pre-built Linux releases require a quite recent distro to run. Windows XP not supported. For older platforms, see [build from source](https://github.com/ak5k/reablink/wiki/Building-from-source-on-Linux). Technically works with any audio drivers, but ALSA, ASIO or CoreAudio are strongly recommended. 
+1. Download [ReaBlink](https://github.com/ak5k/reablink/releases/latest). Pre-built Linux releases require a quite recent distro to run. Windows XP and 32-bit Macs not supported. For older platforms, see [build from source](https://github.com/ak5k/reablink/wiki/Building-from-source-on-Linux). Technically works with any audio drivers, but ALSA, ASIO or CoreAudio are strongly recommended. 
 2. Place reaper_reablink...{dll,dylib,so} into REAPER UserPlugins directory.
 3. Start REAPER.
 4. Load helper/example scripts into REAPER (Actions > Show action list... > New action... > Load ReaScript... and select ReaBlink .lua files).
