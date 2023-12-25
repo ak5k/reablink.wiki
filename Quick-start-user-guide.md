@@ -8,6 +8,6 @@ ReaScript API documentation is provided (Help > ReaScript documentation > 'Blink
 
 In case of one ReaBlink in a Link session, setting ReaBlink to run in Master mode might also help. In case of multiple ReaBlinks in a session, only one should be Master.
 
-Disabling media buffering and prebuffering from REAPER preferences > Audio > Buffering will likely result in better ReaBlink sync and response.
+Disabling media buffering and prebuffering from REAPER Preferences > Audio > Buffering will likely result in better ReaBlink sync and response.
 
 Check forum thread for [more information](https://forum.cockos.com/showthread.php?t=254027) and discussion.
